@@ -1,0 +1,17 @@
+{
+  "name": "@clvrbridge/sdk",
+  "version": "1.0.0",
+  "description": "Smart routing SDK for crypto wallets — 21 providers, one API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["crypto", "wallet", "routing", "onramp", "offramp", "swap", "clvrbridge"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
